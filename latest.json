@@ -1,28 +1,28 @@
 {
-  "version": "1.0.2",
+  "version": "1.0.0",
   "changelog": "• Lepsza wydajność\n• Bardziej przejrzyste GUI\n• Możliwość uruchamiania więcej niż 1 gry naraz",
-  "downloadUrl": "https://github.com/maciciech-create/piernik-client/releases/download/v1.0.2/Aktualizuj-Piernik-Client.exe",
-  "sha256": "46f1c9014386bbbd22cc96ec633b6888198ac4f7c7280932544e32c59b570546",
-  "installerUrl": "https://github.com/maciciech-create/piernik-client/releases/download/v1.0.2/Piernik-Client-Setup-1.0.2.exe",
-  "installerSha256": "a0b41128d28e8a6c04e7086d7b260f2e1f44c60ffcbc6742b71e621cd3baf324",
-  "updaterUrl": "https://github.com/maciciech-create/piernik-client/releases/download/v1.0.2/Aktualizuj-Piernik-Client.exe",
-  "updaterSha256": "46f1c9014386bbbd22cc96ec633b6888198ac4f7c7280932544e32c59b570546",
+  "downloadUrl": "https://github.com/maciciech-create/piernik-client/releases/download/v1.0.0/Aktualizuj-Piernik-Client.exe",
+  "sha256": "404e842eb1e76b72122904eea08340dc3988ea631e88c6ce3c95972a10e1f068",
+  "installerUrl": "https://github.com/maciciech-create/piernik-client/releases/download/v1.0.0/Piernik-Client-Setup-1.0.0.exe",
+  "installerSha256": "564e01fadc684c2bb686d6c2e79bdbce4f8674d1d681f95adeef330df19449ba",
+  "updaterUrl": "https://github.com/maciciech-create/piernik-client/releases/download/v1.0.0/Aktualizuj-Piernik-Client.exe",
+  "updaterSha256": "404e842eb1e76b72122904eea08340dc3988ea631e88c6ce3c95972a10e1f068",
   "platforms": {
     "win32": {
       "mode": "patch",
-      "downloadUrl": "https://github.com/maciciech-create/piernik-client/releases/download/v1.0.2/Aktualizuj-Piernik-Client.exe",
-      "sha256": "46f1c9014386bbbd22cc96ec633b6888198ac4f7c7280932544e32c59b570546"
+      "downloadUrl": "https://github.com/maciciech-create/piernik-client/releases/download/v1.0.0/Aktualizuj-Piernik-Client.exe",
+      "sha256": "404e842eb1e76b72122904eea08340dc3988ea631e88c6ce3c95972a10e1f068"
     },
     "darwin-arm64": {
       "mode": "dmg",
-      "downloadUrl": "https://github.com/maciciech-create/piernik-client/releases/download/v1.0.2/Piernik-Client-1.0.2-arm64.dmg",
+      "downloadUrl": "https://github.com/maciciech-create/piernik-client/releases/download/v1.0.0/Piernik-Client-1.0.0-arm64.dmg",
       "sha256": ""
     },
     "darwin-x64": {
       "mode": "dmg",
-      "downloadUrl": "https://github.com/maciciech-create/piernik-client/releases/download/v1.0.2/Piernik-Client-1.0.2-x64.dmg",
+      "downloadUrl": "https://github.com/maciciech-create/piernik-client/releases/download/v1.0.0/Piernik-Client-1.0.0-x64.dmg",
       "sha256": ""
     }
   },
-  "builtAt": "2026-12-28T09:12:08.994Z"
+  "builtAt": "2026-12-28T09:21:09.409Z"
 }
