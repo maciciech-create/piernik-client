@@ -1,28 +1,28 @@
 {
-  "version": "1.0.0",
-  "changelog": "• Lepsza wydajność\n• Bardziej przejrzyste GUI\n• Możliwość uruchamiania więcej niż 1 gry naraz",
-  "downloadUrl": "https://github.com/maciciech-create/piernik-client/releases/download/v1.0.0/Aktualizuj-Piernik-Client.exe",
-  "sha256": "404e842eb1e76b72122904eea08340dc3988ea631e88c6ce3c95972a10e1f068",
-  "installerUrl": "https://github.com/maciciech-create/piernik-client/releases/download/v1.0.0/Piernik-Client-Setup-1.0.0.exe",
-  "installerSha256": "564e01fadc684c2bb686d6c2e79bdbce4f8674d1d681f95adeef330df19449ba",
-  "updaterUrl": "https://github.com/maciciech-create/piernik-client/releases/download/v1.0.0/Aktualizuj-Piernik-Client.exe",
-  "updaterSha256": "404e842eb1e76b72122904eea08340dc3988ea631e88c6ce3c95972a10e1f068",
+  "version": "1.1.0",
+  "changelog": "• System motywów („Motyw i wygląd”): Piernik, Szmaragd, Ametyst, Karmazyn, Diament (zwykły i z poświatą), tryb ciemny/jasny/auto oraz regulacja przezroczystości\n• Panel aktualnego zużycia RAM i CPU nad sekcją Ustawień\n• Nowe okno aktualizacji przed startem launchera (pasek postępu, procenty i lista zmian)\n• Ochrona pliku options.txt między wersjami i automatyczne presety konfiguracji\n• Przebudowana zakładka Mody: lista wersji od najnowszej do najstarszej, tworzenie paczek modów i podgląd zawartości po dwukliku\n• Nowa paczka optymalizacyjna (14 modów + 3 biblioteki z linkami Modrinth i autorami) zamiast automatycznie instalowanych modów\n• Import ustawień: wszystkie dostępne opcje domyślnie zaznaczone\n• Discord Rich Presence (automatyczny status z aktualną wersją Minecrafta)\n• Osobne okno konsoli Minecraft z minimalizacją i zamykaniem bez przerywania gry\n• Optymalizacja argumentów JVM, przydziału pamięci RAM i zarządzania zasobami",
+  "downloadUrl": "https://github.com/maciciech-create/piernik-client/releases/download/v1.1.0/Aktualizuj-Piernik-Client-1.1.0.exe",
+  "sha256": "c2bae40dbac5d6e00411e32fbb4465b21739d75da8ac9f8fa035f0c7a71087e6",
+  "installerUrl": "https://github.com/maciciech-create/piernik-client/releases/download/v1.1.0/Piernik-Client-Setup-1.1.0.exe",
+  "installerSha256": "3455bb3c6e87aa60998a0880439c03920c78a29e96bd0c865a677c7639b521da",
+  "updaterUrl": "https://github.com/maciciech-create/piernik-client/releases/download/v1.1.0/Aktualizuj-Piernik-Client-1.1.0.exe",
+  "updaterSha256": "c2bae40dbac5d6e00411e32fbb4465b21739d75da8ac9f8fa035f0c7a71087e6",
   "platforms": {
     "win32": {
       "mode": "patch",
-      "downloadUrl": "https://github.com/maciciech-create/piernik-client/releases/download/v1.0.0/Aktualizuj-Piernik-Client.exe",
-      "sha256": "404e842eb1e76b72122904eea08340dc3988ea631e88c6ce3c95972a10e1f068"
+      "downloadUrl": "https://github.com/maciciech-create/piernik-client/releases/download/v1.1.0/Aktualizuj-Piernik-Client-1.1.0.exe",
+      "sha256": "c2bae40dbac5d6e00411e32fbb4465b21739d75da8ac9f8fa035f0c7a71087e6"
     },
     "darwin-arm64": {
       "mode": "dmg",
-      "downloadUrl": "https://github.com/maciciech-create/piernik-client/releases/download/v1.0.0/Piernik-Client-1.0.0-arm64.dmg",
+      "downloadUrl": "https://github.com/maciciech-create/piernik-client/releases/download/v1.1.0/Piernik-Client-1.1.0-arm64.dmg",
       "sha256": ""
     },
     "darwin-x64": {
       "mode": "dmg",
-      "downloadUrl": "https://github.com/maciciech-create/piernik-client/releases/download/v1.0.0/Piernik-Client-1.0.0-x64.dmg",
+      "downloadUrl": "https://github.com/maciciech-create/piernik-client/releases/download/v1.1.0/Piernik-Client-1.1.0-x64.dmg",
       "sha256": ""
     }
   },
-  "builtAt": "2026-12-28T09:21:09.409Z"
+  "builtAt": "2026-12-31T13:14:19.231Z"
 }
